@@ -17,7 +17,7 @@ window.GYM = {
   email: "",                        // opcional: si lo dejás vacío no se muestra
   address: "Hipólito Yrigoyen 345, General Rodríguez",
   mapsQuery: "Hipólito Yrigoyen 345, General Rodríguez, Buenos Aires, Argentina",
-  url: "https://tudominio.com.ar",  // TODO: poner el dominio real
+  url: "https://skolgym.com.ar",
 
   // Horarios (se muestran en "Horarios y ubicación")
   hours: [
