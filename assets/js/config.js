@@ -22,7 +22,9 @@ window.GYM = {
   // Horarios (se muestran en "Horarios y ubicación")
   hours: [
     { days: "Lunes a viernes", time: "07:00 – 22:00" },
-    { days: "Sábados",         time: "09:00 – 14:00" }
+    { days: "Sábados",         time: "09:00 – 14:00" },
+    { days: "Feriados",        time: "09:00 – 14:00" },
+    { days: "Domingos",        time: "Cerrado" }
   ],
 
   // Planes. Mientras no estén definidos, se muestra una sola tarjeta que invita a consultar.
