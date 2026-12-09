@@ -1,0 +1,20 @@
+IMÁGENES DEL SITIO (ya cargadas)
+
+logo.png / favicon.png      Logo circular con fondo transparente (generado desde el logo original).
+og.jpg                      1200x630. Vista previa al compartir el link por WhatsApp/Instagram.
+hero.jpg                    Portada (press de banca). Está a 1170 px de ancho; si tienen el original en mayor resolución, reemplazarlo (idealmente 1920 px de ancho, JPG ~200 KB).
+gym-interior.jpg            Sala de máquinas
+gym-fachada.jpg             Frente del local
+gym-hipthrust.jpg           Hip thrust
+gym-mancuernas.jpg          Rack de mancuernas
+gym-poleas.jpg              Polea
+tec-plancha.jpg             Tips de técnica (carrusel): plancha
+tec-prensa.jpg              ... prensa
+tec-sentadilla.jpg          ... sentadilla con banda
+tec-jalon.jpg               ... jalón al pecho
+recorrido-poster.jpg        Imagen previa del video del recorrido
+../video/recorrido.mp4      Video del recorrido (720x1280, ~7,7 MB)
+
+Para cambiar una foto, reemplazá el archivo manteniendo el mismo nombre.
+Consejo: JPG calidad 75-80 y menos de ~300 KB cada una (squoosh.app, gratis).
+Solo usar fotos propias o con permiso de las personas que aparecen.
