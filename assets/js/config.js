@@ -11,7 +11,7 @@ window.GYM = {
   // TODO: WhatsApp del gimnasio. Código de país + área + número, SIN 0 ni 15 ni signos.
   // Ejemplo (Buenos Aires): 54 9 11 1234 5678  ->  "5491112345678"
   whatsapp: "5491122972248",
-  whatsappMsg: "Hola! Quiero info para empezar a entrenar en SKOL GYM.",
+  whatsappMsg: "Hola! vi la página y quiero info para empezar a entrenar en Skol",
 
   instagram: "skolgym",             // usuario, sin @
   email: "",                        // opcional: si lo dejás vacío no se muestra
