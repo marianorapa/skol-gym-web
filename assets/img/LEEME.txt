@@ -11,7 +11,6 @@ gym-poleas.jpg              Polea
 tec-plancha.jpg             Tips de técnica (carrusel): plancha
 tec-prensa.jpg              ... prensa
 tec-sentadilla.jpg          ... sentadilla con banda
-tec-jalon.jpg               ... jalón al pecho
 recorrido-poster.jpg        Imagen previa del video del recorrido
 ../video/recorrido.mp4      Video del recorrido (720x1280, ~7,7 MB)
 
